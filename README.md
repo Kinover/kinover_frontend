@@ -1,5 +1,9 @@
 # <img src="https://avatars.githubusercontent.com/u/206313018?s=200&v=4" width="44" alt="Kinover Logo" /> Kinover 프론트엔드
 
+> [!NOTE]
+> **서비스 종료 · 기록 보관용 저장소**  
+> Kinover는 현재 서비스가 종료되어 App Store 등에서 더 이상 제공되지 않습니다. 이 저장소는 개발 기록 보관을 위해 공개 상태로 유지합니다.
+
 **Kinover**는 가족만을 위한 비공개 SNS 서비스입니다.  
 이 저장소는 Kinover 앱의 **프론트엔드 코드베이스**이며, **React Native** 기반으로 개발되었습니다.
 
@@ -68,3 +72,7 @@ npm run ios
 
 <br/>
 
+## 관련 저장소
+
+- 백엔드: [Kinover/kinover_backend](https://github.com/Kinover/kinover_backend)
+- 개발 중 작성한 이슈 대응 기록: [`docs/`](./docs), [`docs/dev-notes/`](./docs/dev-notes)

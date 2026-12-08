@@ -94,3 +94,6 @@ android/app/my-release-key.keystore
 .expo
 dist/
 web-build/
+# Archives
+*.zip
+__MACOSX/
