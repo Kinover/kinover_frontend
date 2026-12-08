@@ -93,4 +93,3 @@ npm run ios
 ## 관련 저장소
 
 - 백엔드: [Kinover/kinover_backend](https://github.com/Kinover/kinover_backend)
-- 개발 중 작성한 이슈 대응 기록: [`docs/`](./docs), [`docs/dev-notes/`](./docs/dev-notes)
